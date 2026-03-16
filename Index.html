@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aqua Paradise Aquarium Portal</title>
+
+<style>
+
+body{
+font-family: Arial;
+margin:0;
+background:#e8f7ff;
+}
+
+header{
+background:#0077b6;
+color:white;
+padding:20px;
+text-align:center;
+}
+
+nav{
+background:#023e8a;
+padding:10px;
+text-align:center;
+}
+
+nav a{
+color:white;
+margin:15px;
+text-decoration:none;
+font-weight:bold;
+}
+
+.hero{
+background:url("https://images.unsplash.com/photo-1520301255226-bf5f144451c1") center/cover;
+height:300px;
+display:flex;
+align-items:center;
+justify-content:center;
+color:white;
+font-size:40px;
+font-weight:bold;
+}
+
+.section{
+padding:40px;
+}
+
+h2{
+color:#023e8a;
+}
+
+.product-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:20px;
+}
+
+.card{
+background:white;
+padding:15px;
+border-radius:10px;
+box-shadow:0 0 10px rgba(0,0,0,0.1);
+text-align:center;
+}
+
+.card img{
+width:100%;
+height:150px;
+object-fit:cover;
+border-radius:10px;
+}
+
+.price{
+color:green;
+font-weight:bold;
+}
+
+footer{
+background:#0077b6;
+color:white;
+text-align:center;
+padding:20px;
+margin-top:30px;
+}
+
+.whatsapp{
+position:fixed;
+bottom:20px;
+right:20px;
+background:#25D366;
+color:white;
+padding:15px;
+border-radius:50%;
+font-size:20px;
+text-decoration:none;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Aqua Paradise</h1>
+<p>Your Ultimate Aquarium Store</p>
+</header>
+
+<nav>
+<a href="#freshwater">Freshwater Fish</a>
+<a href="#saltwater">Saltwater Fish</a>
+<a href="#tanks">Aquariums</a>
+<a href="#accessories">Accessories</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<div class="hero">
+Welcome to Aqua Paradise
+</div>
+
+<section class="section" id="freshwater">
+<h2>Freshwater Fish</h2>
+
+<div class="product-grid">
+
+<div class="card">
+<img src="https://upload.wikimedia.org/wikipedia/commons/2/25/Common_goldfish.jpg">
+<h3>Common Goldfish</h3>
+<p class="price">₹50</p>
+</div>
+
+<div class="card">
+<img src="https://upload.wikimedia.org/wikipedia/commons/5/5b/Betta_splendens.jpg">
+<h3>Betta Fish</h3>
+<p class="price">₹120</p>
+</div>
+
+<div class="card">
+<img src="https://upload.wikimedia.org/wikipedia/commons/9/9e/Poecilia_reticulata.jpg">
+<h3>Guppy</h3>
+<p class="price">₹40</p>
+</div>
+
+<div class="card">
+<img src="https://upload.wikimedia.org/wikipedia/commons/f/f7/Neon_tetra.jpg">
+<h3>Neon Tetra</h3>
+<p class="price">₹60</p>
+</div>
+
+<div class="card">
+<img src="https://upload.wikimedia.org/wikipedia/commons/7/76/Pterophyllum_scalare.jpg">
+<h3>Angelfish</h3>
+<p class="price">₹250</p>
+</div>
+
+<div class="card">
+<img src="https://upload.wikimedia.org/wikipedia/commons/4/49/Corydoras_aeneus.jpg">
+<h3>Corydoras Catfish</h3>
+<p class="price">₹200</p>
+</div>
+
+</div>
+</section>
+
+<section class="section" id="saltwater">
+<h2>Saltwater Fish</h2>
+
+<div class="product-grid">
+
+<div class="card">
+<img src="https://upload.wikimedia.org/wikipedia/commons/0/0a/Amphiprion_ocellaris.jpg">
+<h3>Clownfish (Nemo)</h3>
+<p class="price">₹1200</p>
+</div>
+
+<div class="card">
+<img src="https://upload.wikimedia.org/wikipedia/commons/6/6d/Paracanthurus_hepatus.jpg">
+<h3>Blue Tang</h3>
+<p class="price">₹3500</p>
+</div>
+
+<div class="card">
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/e4/Zebrasoma_flavescens.jpg">
+<h3>Yellow Tang</h3>
+<p class="price">₹4500</p>
+</div>
+
+</div>
+</section>
+
+<section class="section" id="tanks">
+<h2>Aquarium Tanks</h2>
+
+<div class="product-grid">
+
+<div class="card">
+<h3>1 ft Tank</h3>
+<p class="price">₹700</p>
+</div>
+
+<div class="card">
+<h3>2 ft Tank</h3>
+<p class="price">₹1800</p>
+</div>
+
+<div class="card">
+<h3>3 ft Tank</h3>
+<p class="price">₹3500</p>
+</div>
+
+<div class="card">
+<h3>4 ft Tank</h3>
+<p class="price">₹6500</p>
+</div>
+
+<div class="card">
+<h3>5 ft Tank</h3>
+<p class="price">₹9000</p>
+</div>
+
+</div>
+</section>
+
+<section class="section" id="accessories">
+<h2>Aquarium Accessories</h2>
+
+<div class="product-grid">
+
+<div class="card">
+<h3>Internal Filter</h3>
+<p class="price">₹500</p>
+</div>
+
+<div class="card">
+<h3>Air Pump</h3>
+<p class="price">₹350</p>
+</div>
+
+<div class="card">
+<h3>Heater</h3>
+<p class="price">₹600</p>
+</div>
+
+<div class="card">
+<h3>LED Light</h3>
+<p class="price">₹900</p>
+</div>
+
+<div class="card">
+<h3>Fish Food</h3>
+<p class="price">₹250</p>
+</div>
+
+</div>
+</section>
+
+<section class="section" id="contact">
+<h2>Contact Aqua Paradise</h2>
+
+<p>Phone: +91 85200544415</p>
+<p>Email: aquaparadise@email.com</p>
+<p>Location: India</p>
+
+</section>
+
+<footer>
+<p>© 2026 Aqua Paradise Aquarium Store</p>
+</footer>
+
+<a class="whatsapp" href="https://wa.me/91+8520054415">W</a>
+
+</body>
+</html>
